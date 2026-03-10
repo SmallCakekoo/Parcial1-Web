@@ -1,0 +1,8 @@
+.name-card {
+  display: flex;
+  align-items: center;
+}
+
+.name-card-number {
+  padding-right: 10px;
+}
